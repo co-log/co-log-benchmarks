@@ -1,5 +1,6 @@
-{-# LANGUAGE OverloadedStrings #-}
-{-# LANGUAGE PatternSynonyms   #-}
+{-# LANGUAGE ExplicitNamespaces #-}
+{-# LANGUAGE OverloadedStrings  #-}
+{-# LANGUAGE PatternSynonyms    #-}
 
 module Main
        ( main
@@ -9,7 +10,7 @@ import Control.Exception (onException)
 import Control.Monad (replicateM_)
 import GHC.Stack (HasCallStack, callStack, emptyCallStack)
 
-import Colog (pattern D, LogAction, Message, Msg (..), cmap, cmapM, defaultFieldMap, fmtMessage,
+import Colog (data D, LogAction, Message, Msg (..), cmap, cmapM, defaultFieldMap, fmtMessage,
               fmtRichMessageDefault, logByteStringStderr, logByteStringStdout, logPrint,
               logStringStdout, logTextStdout, richMessageAction, upgradeMessageAction, (<&))
 import Test.Tasty.Bench ( bench, defaultMain, nfIO, Benchmark )
